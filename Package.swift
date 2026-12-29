@@ -30,8 +30,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ContentsquareCore",
-            url: "https://github.com/ContentSquare/apple-core-sdk/releases/download/0.2.5/package.zip",
-            checksum: "0689bcb46193de3e259d060271459656f8a357b223b6ef314b04263b6740367b"
+            url: "https://github.com/ContentSquare/apple-core-sdk/releases/download/0.3.0-alpha.3/package.zip",
+            checksum: "707e2a7bf81fc8baff0d370afaeadcfe56346a4c6b10b0417602e51efe9d0707"
     )
     ],
     swiftLanguageVersions: [.v5]
